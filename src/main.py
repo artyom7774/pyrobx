@@ -2,12 +2,17 @@ from pyrobx import *
 
 language("ru.json")
 
-run("7upr/upr_14_4.py").speed = 4
+run("7prim/prim_12_10.py").speed = 4
 
-while not wrt():
+while wup():
     rt()
 
-while not wdn():
-    dn()
+up()
+lt()
+
+while not wlt():
+    fill()
+
+    lt()
 
 stop()
